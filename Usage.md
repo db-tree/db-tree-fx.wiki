@@ -1,10 +1,3 @@
-# DB Tree
-Database row search and navigation using primary and foreign key constaints.
-
-[[https://github.com/vzhn/db-tree-fx/blob/master/site/screen.png|alt=MainWindow]]
-
-## Usage
-
 ### Search
 Enter text to the search field and hit `Enter`:
 
