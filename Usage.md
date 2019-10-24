@@ -18,7 +18,7 @@ Expanding `JOB_ID` node gives you access to referenced row in `JOBS` table:
 ### Human-readable value expressions
 
 Note that primary key value `AD_ASST` is not readable enough. `Administration Assistant` is more convenient. 
-There is ability to compose readable string from
+There is an ability to compose readable string from
 other columns value. Double-click `String` cell and type `JOB_TITLE`: 
 
 [[https://github.com/vzhn/db-tree-fx/blob/master/site/search-5.png]]
